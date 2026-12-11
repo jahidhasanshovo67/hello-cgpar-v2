@@ -1,0 +1,102 @@
+[
+  {
+    "address_lines": [
+      "CWS (C)-10, Bir Uttam A K Khandakar Road",
+      "Gulshan-01",
+      "Ward-19, Dhaka North City Corporation"
+    ],
+    "address_text": "CWS (C)-10, Bir Uttam A K Khandakar Road\nGulshan-01\nWard-19, Dhaka North City Corporation",
+    "company": "Dhaka Bank PLC",
+    "designation": "Head of HR",
+    "email": "2331463@iub.edu.bd",
+    "letter_date": "2026-12-10",
+    "major": "MIS",
+    "major_full": "Management Information Systems (MIS)",
+    "name": "Farjana Afrin Nahin",
+    "official": "Director",
+    "school": "School of Business & Entrepreneurship (SBE)",
+    "school_short": "SBE",
+    "semester": "Autumn",
+    "sheet_name": "SBE Autumn 2026",
+    "sl": 1,
+    "start_month": "December, 2026",
+    "student_id": "2331463",
+    "year": 2026,
+    "gender": "Female"
+  },
+  {
+    "address_lines": [
+      "MTB Centre",
+      "26 Gulshan Avenue, Gulshan 1",
+      "Dhaka 1212"
+    ],
+    "address_text": "MTB Centre\n26 Gulshan Avenue, Gulshan 1\nDhaka 1212",
+    "company": "Mutual Trust Bank PLC",
+    "designation": "Head of HR",
+    "email": "2010415@iub.edu.bd",
+    "letter_date": "2026-12-10",
+    "major": "MIS",
+    "major_full": "Management Information Systems (MIS)",
+    "name": "Sharuk Hasan",
+    "official": "Director",
+    "school": "School of Business & Entrepreneurship (SBE)",
+    "school_short": "SBE",
+    "semester": "Autumn",
+    "sheet_name": "SBE Autumn 2026",
+    "sl": 2,
+    "start_month": "December, 2026",
+    "student_id": "2010415",
+    "year": 2026,
+    "gender": "Male"
+  },
+  {
+    "address_lines": [
+      "CWS (C)-10, Bir Uttam A K Khandakar Road",
+      "Gulshan-01",
+      "Ward-19, Dhaka North City Corporation"
+    ],
+    "address_text": "CWS (C)-10, Bir Uttam A K Khandakar Road\nGulshan-01\nWard-19, Dhaka North City Corporation",
+    "company": "Dhaka Bank PLC",
+    "designation": "Head of HR",
+    "email": "2010415@iub.edu.bd",
+    "letter_date": "2026-12-10",
+    "major": "MIS",
+    "major_full": "Management Information Systems (MIS)",
+    "name": "Sharuk Hasan",
+    "official": "Director",
+    "school": "School of Business & Entrepreneurship (SBE)",
+    "school_short": "SBE",
+    "semester": "Autumn",
+    "sheet_name": "SBE Autumn 2026",
+    "sl": 3,
+    "start_month": "December, 2026",
+    "student_id": "2010415",
+    "year": 2026,
+    "gender": "Male"
+  },
+  {
+    "address_lines": [
+      "Banglabazar",
+      "Gazipur",
+      "Dhaka, Bangladesh 1205"
+    ],
+    "address_text": "Banglabazar\nGazipur\nDhaka, Bangladesh 1205",
+    "company": "Wohab Ideal Public School",
+    "designation": "Head of HR",
+    "email": "2334324@iub.edu.bd",
+    "letter_date": "2026-12-10",
+    "major": "CSE",
+    "major_full": "Computer Science & Engineering (CSE)",
+    "name": "Jishan Ahmed",
+    "official": "Director",
+    "school": "School of Engineering, Technology & Sciences (SETS)",
+    "school_short": "SETS",
+    "semester": "Autumn",
+    "sheet_name": "SETS Autumn 2026",
+    "sl": 1,
+    "start_month": "December, 2026",
+    "student_id": "2334324",
+    "year": 2026,
+    "gender": "Male"
+  }
+]
